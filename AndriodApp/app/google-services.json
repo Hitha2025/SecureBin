@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "383027583010",
+    "firebase_url": "https://binnew-default-rtdb.firebaseio.com",
+    "project_id": "binnew",
+    "storage_bucket": "binnew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383027583010:android:9b6bc8d9ab07b6439f127b",
+        "android_client_info": {
+          "package_name": "com.hitha.securebin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnIk8lCKWwgO2pCndvKDPLjd9Hsi-YgAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
